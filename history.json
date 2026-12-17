@@ -1,70 +1,74 @@
 {
-  "date": "2026-12-16",
-  "startCount": 6516,
-  "followerCount": 6559,
+  "date": "2026-12-17",
+  "startCount": 6559,
+  "followerCount": 6566,
   "contents": {
     "134751834": {
-      "likes": 2191,
-      "comments": 232
+      "likes": 2195,
+      "comments": 236
+    },
+    "197957683": {
+      "likes": 157,
+      "comments": 43
     },
     "197752238": {
-      "likes": 89,
-      "comments": 33
+      "likes": 165,
+      "comments": 62
     },
     "197487274": {
-      "likes": 197,
-      "comments": 38
+      "likes": 209,
+      "comments": 39
     },
     "197234748": {
-      "likes": 199,
-      "comments": 55
+      "likes": 215,
+      "comments": 58
     },
     "197028769": {
-      "likes": 163,
-      "comments": 61
+      "likes": 169,
+      "comments": 64
     },
     "196580295": {
-      "likes": 194,
+      "likes": 195,
       "comments": 82
     },
     "196660436": {
-      "likes": 202,
-      "comments": 78
+      "likes": 206,
+      "comments": 80
     },
     "196475514": {
-      "likes": 175,
+      "likes": 176,
       "comments": 53
     },
     "196199408": {
-      "likes": 208,
+      "likes": 209,
       "comments": 72
     },
     "195908114": {
-      "likes": 201,
+      "likes": 202,
       "comments": 41
     },
     "195721795": {
-      "likes": 322,
+      "likes": 323,
       "comments": 58
     },
     "195589779": {
-      "likes": 344,
-      "comments": 79
+      "likes": 346,
+      "comments": 81
     },
     "195228621": {
-      "likes": 198,
+      "likes": 199,
       "comments": 51
     },
     "195114334": {
-      "likes": 264,
+      "likes": 268,
       "comments": 57
     },
     "194721302": {
-      "likes": 219,
+      "likes": 221,
       "comments": 16
     },
     "194627289": {
-      "likes": 210,
+      "likes": 212,
       "comments": 41
     },
     "194386931": {
@@ -72,19 +76,19 @@
       "comments": 42
     },
     "194269683": {
-      "likes": 315,
+      "likes": 314,
       "comments": 59
     },
     "194031498": {
-      "likes": 250,
+      "likes": 251,
       "comments": 55
     },
     "193368949": {
-      "likes": 204,
-      "comments": 48
+      "likes": 205,
+      "comments": 49
     },
     "193591924": {
-      "likes": 178,
+      "likes": 179,
       "comments": 31
     },
     "193429748": {
@@ -92,23 +96,23 @@
       "comments": 51
     },
     "193187178": {
-      "likes": 313,
+      "likes": 314,
       "comments": 57
     },
     "192855266": {
-      "likes": 255,
+      "likes": 256,
       "comments": 51
     },
     "192734879": {
-      "likes": 1216,
+      "likes": 1220,
       "comments": 91
     },
     "192384219": {
-      "likes": 898,
+      "likes": 899,
       "comments": 59
     },
     "192400456": {
-      "likes": 225,
+      "likes": 226,
       "comments": 58
     },
     "190577485": {
@@ -120,15 +124,15 @@
       "comments": 43
     },
     "191768718": {
-      "likes": 204,
-      "comments": 47
+      "likes": 206,
+      "comments": 48
     },
     "191029897": {
       "likes": 233,
       "comments": 42
     },
     "191508561": {
-      "likes": 176,
+      "likes": 177,
       "comments": 47
     },
     "191212491": {
@@ -144,12 +148,12 @@
       "comments": 39
     },
     "190677310": {
-      "likes": 195,
+      "likes": 197,
       "comments": 51
     },
     "186715175": {
-      "likes": 134,
-      "comments": 25
+      "likes": 137,
+      "comments": 26
     },
     "190396106": {
       "likes": 137,
@@ -292,7 +296,7 @@
       "comments": 41
     },
     "184277281": {
-      "likes": 216,
+      "likes": 217,
       "comments": 46
     },
     "184177630": {
@@ -304,7 +308,7 @@
       "comments": 46
     },
     "183646844": {
-      "likes": 186,
+      "likes": 187,
       "comments": 46
     },
     "183498598": {
@@ -316,7 +320,7 @@
       "comments": 45
     },
     "183218578": {
-      "likes": 187,
+      "likes": 188,
       "comments": 67
     },
     "181679351": {
@@ -348,7 +352,7 @@
       "comments": 31
     },
     "181946371": {
-      "likes": 167,
+      "likes": 168,
       "comments": 33
     },
     "181837968": {
@@ -420,7 +424,7 @@
       "comments": 38
     },
     "179118567": {
-      "likes": 475,
+      "likes": 477,
       "comments": 73
     },
     "178933369": {
@@ -604,7 +608,7 @@
       "comments": 29
     },
     "172071889": {
-      "likes": 197,
+      "likes": 198,
       "comments": 72
     },
     "172208221": {
@@ -860,7 +864,7 @@
       "comments": 35
     },
     "163314935": {
-      "likes": 171,
+      "likes": 170,
       "comments": 26
     },
     "163156974": {
@@ -1164,7 +1168,7 @@
       "comments": 14
     },
     "151668402": {
-      "likes": 176,
+      "likes": 178,
       "comments": 22
     },
     "151517387": {
@@ -1220,7 +1224,7 @@
       "comments": 21
     },
     "149450317": {
-      "likes": 145,
+      "likes": 146,
       "comments": 16
     },
     "149436000": {
@@ -1328,7 +1332,7 @@
       "comments": 11
     },
     "145556640": {
-      "likes": 225,
+      "likes": 226,
       "comments": 15
     },
     "145235490": {
@@ -1364,8 +1368,8 @@
       "comments": 33
     },
     "144107900": {
-      "likes": 280,
-      "comments": 34
+      "likes": 281,
+      "comments": 35
     },
     "143982414": {
       "likes": 382,
@@ -1448,7 +1452,7 @@
       "comments": 10
     },
     "141048789": {
-      "likes": 359,
+      "likes": 360,
       "comments": 34
     },
     "140839306": {
@@ -1520,15 +1524,15 @@
       "comments": 19
     },
     "139013716": {
-      "likes": 172,
+      "likes": 173,
       "comments": 24
     },
     "138911605": {
-      "likes": 215,
+      "likes": 216,
       "comments": 44
     },
     "138691763": {
-      "likes": 59,
+      "likes": 58,
       "comments": 3
     },
     "138645352": {
@@ -1716,7 +1720,7 @@
       "comments": 81
     },
     "132869747": {
-      "likes": 340,
+      "likes": 341,
       "comments": 43
     },
     "132496964": {
@@ -1836,7 +1840,7 @@
       "comments": 51
     },
     "129095243": {
-      "likes": 240,
+      "likes": 241,
       "comments": 138
     },
     "129057919": {
@@ -2128,7 +2132,7 @@
       "comments": 4
     },
     "122920264": {
-      "likes": 15,
+      "likes": 16,
       "comments": 3
     },
     "122782874": {
@@ -2148,7 +2152,7 @@
       "comments": 0
     },
     "122359062": {
-      "likes": 14,
+      "likes": 15,
       "comments": 2
     },
     "122335669": {
@@ -2196,11 +2200,11 @@
       "comments": 6
     },
     "121446265": {
-      "likes": 31,
+      "likes": 32,
       "comments": 4
     },
     "116750405": {
-      "likes": 68,
+      "likes": 71,
       "comments": 19
     }
   }
